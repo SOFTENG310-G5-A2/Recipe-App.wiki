@@ -1,8 +1,8 @@
 ### Contributions made by each member:
 
-* Ronak:
-* Hayley:
-* Jess:
-* Reece:
+* James: Created the search and results pages, header, 
+* Hayley: 
+* Jess: 
+* Reece: 
 * Rikki: Documentation (README.md, CONTRIBUTING.md, CODE_OF_CONDUCT.md, LICENSE.md, and wiki)
-* Ronak: 
+* Ronak: Database (MongoDB), Tests, 
