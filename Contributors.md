@@ -1,3 +1,5 @@
+We would like to acknowledge those who have made a contribution to Meal Match
+
 ### Contributers to the Meal Match app
 * Reece - [rtal831](https://github.com/rtal831)
 * Ronak - [Ronak1605](https://github.com/Ronak1605)
