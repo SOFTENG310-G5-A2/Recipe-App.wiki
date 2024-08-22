@@ -5,5 +5,8 @@ Meal Match aims to use Artificial Intelligence and the abundance of recipes onli
 Here we provide more detailed information about the project, and welcome anybody to make their own contribution.
 
 The wiki provides additional project documentation, including a list of contributors, a list of
-contributions, and minutes from group meetings
+contributions, and minutes from group meetings, which can be accessed below:
+* [[Contributors]]
+* [[Contributions]]
+* [[Meetings]]
 
