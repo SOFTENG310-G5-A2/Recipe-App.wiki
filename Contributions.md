@@ -1,4 +1,4 @@
-Here are the specific contributions made by each contributor:
+### Contributions made by each member:
 
 * Ronak:
 * Hayley:
