@@ -42,12 +42,12 @@ Logo complete
 
 NEED to set up sonar and synk!!!!
 
-### Meeting 7 - 21/08/2024
+### Meeting 7 - 21/08/2024 (8:30pm)
 Update and check in, plan for tomorrow:
 Have everything finished by 3pm
 Submit at 5
 
-### Meeting 8 - 22/08/2024
+### Meeting 8 - 22/08/2024 (10am)
 Due tonight...
 Ronak almost done with tests
 
