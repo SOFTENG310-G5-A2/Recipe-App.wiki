@@ -8,5 +8,5 @@ The wiki provides additional project documentation, including a list of contribu
 contributions, and minutes from group meetings, which can be accessed below:
 * [[Contributors]]
 * [[Contributions]]
-* [[Meetings]]
+* [[Meeting minutes]]
 
