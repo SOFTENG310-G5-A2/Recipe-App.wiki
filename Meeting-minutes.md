@@ -35,7 +35,7 @@ TODO
 - Reece working on designing and implementing the recipe page, and designing/implementing a saved recipes page
 
 
-## Meeting 6 - 16/08/2024 (10am)
+### Meeting 6 - 16/08/2024 (10am)
 
 James completed figma prototype
 Logo complete 
