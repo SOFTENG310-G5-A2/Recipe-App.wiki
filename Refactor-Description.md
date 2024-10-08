@@ -4,6 +4,7 @@ For this code refactor, the main concerns were usability, maintainability and re
 Previously, there were areas where a lot of the frontend logic was repeated directly into its associated classes. The main concern of this was repeating code in multiple classes, making them unnecessarily long and difficult to read.
 ## Changes Made
 An example of this is the _RecipeCard_ logic. Originally, it was troublesome to add another recipe card in our project as we would have to write the full frontend logic again.
+
 **Before**:
 > FeatureToday.jsx
 ![image](https://github.com/user-attachments/assets/11883d29-8f9f-4e4d-8984-d3e66f2f750f)
