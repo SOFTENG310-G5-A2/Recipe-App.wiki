@@ -23,6 +23,7 @@ By extracting the _RecipeCard_ logic into it's own component, it becomes reusabl
 Formerly, many methods and sections in the project were time consuming to understand due to the lack of _JavaDocs_ in the codebase. Without proper documentation, a lot of time would be spent in understanding the code as we were left to derive the explanations ourselves.
 ## Changes Made
 We have added _JavaDocs_ in the codebase for better readability and documentation. An example is given below
+
 **Before**:
 >No Comments
 ![image](https://github.com/user-attachments/assets/a072294a-684b-45c8-a6ac-6ada1b72fe9c)
