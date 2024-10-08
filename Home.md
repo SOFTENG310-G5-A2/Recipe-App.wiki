@@ -9,4 +9,5 @@ contributions, and minutes from group meetings, which can be accessed below:
 * [[Contributors]]
 * [[Contributions]]
 * [[Meeting minutes (A1)]]
+* [[Meeting minutes (A2)]]
 * [[Refactor Description]]
