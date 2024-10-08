@@ -1,7 +1,7 @@
 For this code refactor, the main concerns were usability, maintainability and readability of code. The goal of this refactor was to improve the current codebase without changing the functionality of the code. Discussed below are various tasks done to refactor the code.
 
 # Component Extraction
-Previously, there were areas where a lot of the frontend logic was directly into its associated classes. The main concern of this was repeating code in multiple classes, making them unnecessarily long and difficult to read.
+Previously, there were areas where a lot of the frontend logic was repeated directly into its associated classes. The main concern of this was repeating code in multiple classes, making them unnecessarily long and difficult to read.
 ## Changes Made
 An example of this is the _RecipeCard_ logic. Originally, it was troublesome to add another recipe card in our project as we would have to write the full frontend logic again.
 **Before**:
