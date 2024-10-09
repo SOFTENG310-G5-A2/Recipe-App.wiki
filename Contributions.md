@@ -12,8 +12,8 @@
 #### Assignment 2
 
 * Hamish Patel: Refactoring, Frontend HomePage, Documentation
-* Nicholas Lianto: 
-* Stephen Fang: 
-* Thisuka Matara Arachchige: 
-* Zion Suh: 
+* Nicholas Lianto: Mobile Implementation, Featured Today
+* Stephen Fang: Server Startup, Frontend styling, Refactoring
+* Thisuka Matara Arachchige: Social Sharing, Project Deployment
+* Zion Suh: Documentation, Featured Today, Generation Prompt, Filter & Substitution Prompt
 
