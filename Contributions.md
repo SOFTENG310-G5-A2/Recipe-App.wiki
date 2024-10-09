@@ -11,7 +11,7 @@
 
 #### Assignment 2
 
-* Hamish Patel: 
+* Hamish Patel: Refactoring, Frontend HomePage, Documentation
 * Nicholas Lianto: 
 * Stephen Fang: 
 * Thisuka Matara Arachchige: 
